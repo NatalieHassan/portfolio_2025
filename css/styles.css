@@ -1,0 +1,10 @@
+/* Extracted styles from index.html */
+body {
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+}
+.gradient-text {
+  background: linear-gradient(to right, #0f766e, #0ea5e9);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
